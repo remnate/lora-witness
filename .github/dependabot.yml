@@ -1,0 +1,11 @@
+version: 2
+updates:
+  # The actions are pinned to commits, so updates have to come as pull requests.
+  # Python packages stay out on purpose: the loader pins are part of the published measurements.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]
